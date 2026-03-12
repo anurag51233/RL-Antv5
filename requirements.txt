@@ -1,0 +1,11 @@
+numpy
+python-multipart
+scipy
+gymnasium
+gymnasium[classic-control]
+gymnasium[atari]
+gymnasium[mujoco]
+gymnasium[accept-rom-license]
+tyro
+tensorboard
+
